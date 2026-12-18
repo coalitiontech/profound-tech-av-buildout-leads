@@ -1,0 +1,15 @@
+# Plaintext lead data, client inputs and caches never leave this machine.
+data/
+.cache/
+.env
+.DS_Store
+.claude/
+node_modules/
+# Working notes that name real leads or internal decisions. The repository is public.
+LEAD-MODEL.md
+brief.md
+RESUME.md
+
+# Working files from the source search: raw samples can name private people. Never packed, never pushed.
+notes/
+BRAND.md

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AV Project Desk</title>
+<link rel="icon" href="logo-profound-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<!-- The password page is a postal label, the same one that sits on every lead's letter. -->
+<style>
+  :root { --ink: #1f1f1f; --muted: #6a6560; --navy: #0e4574; --navy-deep: #0a3457; --edge: #8c857e; --store: #173760; --bad: #a8322a; --font: Poppins, "Century Gothic", "Trebuchet MS", sans-serif; }
+  * { box-sizing: border-box; }
+  html { color-scheme: light; }
+  body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 20px; background: #f9f9f9; font: 400 14px/1.5 var(--font); color: var(--ink); caret-color: var(--navy); }
+  ::selection { background: var(--navy); color: #fff; }
+  form { width: min(520px, 100%); background: #fff; border: 4px solid var(--navy); }
+  .from { display: flex; align-items: center; gap: 22px; padding: 18px 26px; border-bottom: 4px solid var(--navy); }
+  .from img { width: 158px; height: auto; display: block; }
+  .from p { margin: 0; font-size: 12.5px; color: var(--muted); }
+  .to { padding: 26px 26px 28px; }
+  h1 { margin: 0; font-size: 26px; font-weight: 700; line-height: 1.2; color: var(--navy); }
+  .to p { margin: 4px 0 20px; }
+  label { display: block; font-weight: 500; margin-bottom: 5px; }
+  .row { display: flex; }
+  input { flex: 1; min-width: 0; min-height: 46px; padding: 9px 12px; border: 1px solid var(--edge); border-right: 0; border-radius: 0; font: 400 16px/1.4 var(--font); color: var(--ink); background: #fff; }
+  button { min-height: 46px; padding: 9px 22px; border: 1px solid var(--navy); border-radius: 0; background: var(--navy); color: #fff; font: 500 14px/1.4 var(--font); cursor: pointer; white-space: nowrap; }
+  button:hover { background: var(--navy-deep); }
+  button:disabled { opacity: .65; cursor: default; }
+  :focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; position: relative; }
+  .err { color: var(--bad); font-weight: 500; min-height: 21px; margin-top: 8px; }
+  .also { display: flex; align-items: center; gap: 14px; padding: 0 26px 22px; font-size: 12.5px; color: var(--muted); }
+  .plate { background: var(--store); padding: 9px 12px; }
+  .plate img { display: block; width: 132px; height: auto; }
+  @media (max-width: 440px) { .from { display: block; } .from p { margin-top: 10px; } .row { display: block; } input { width: 100%; border-right: 1px solid var(--edge); } button { width: 100%; margin-top: 10px; } }
+</style>
+</head>
+<body>
+<form id="f" autocomplete="off">
+  <div class="from"><img src="logo-profound-color.svg" alt="Profound Technologies" width="174" height="49"><p>125 Little Conestoga Road<br>Chester Springs, PA 19425</p></div>
+  <div class="to">
+    <h1>AV Project Desk</h1>
+    <p>For staff. Enter the password to open the list.</p>
+    <label for="pw">Password</label>
+    <div class="row"><input id="pw" type="password" autofocus required><button id="go">Open the list</button></div>
+    <div class="err" id="err" role="alert"></div>
+  </div>
+  <div class="also"><span>Also for</span><span class="plate"><img src="logo-chestersprings.png" alt="Chester Springs AV" width="500" height="85"></span></div>
+</form>
+<script>
+(function () {
+  var P = __PAYLOAD__;
+  var K = 'leaddesk-gate-' + location.pathname;
+  var dec = function (s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); };
+  async function open(pw) {
+    var enc = new TextEncoder();
+    var base = await crypto.subtle.importKey('raw', enc.encode(pw), 'PBKDF2', false, ['deriveKey']);
+    var key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: dec(P.s), iterations: P.n, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    var plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: dec(P.i) }, key, dec(P.c));
+    var stream = new Blob([plain]).stream().pipeThrough(new DecompressionStream('gzip'));
+    return await new Response(stream).text();
+  }
+  function show(html) { document.open(); document.write(html); document.close(); }
+  var saved = sessionStorage.getItem(K);
+  if (saved) open(saved).then(show).catch(function () { sessionStorage.removeItem(K); });
+  document.getElementById('f').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var pw = document.getElementById('pw').value, btn = document.getElementById('go');
+    btn.disabled = true; btn.textContent = 'Checking...';
+    open(pw).then(function (html) { sessionStorage.setItem(K, pw); show(html); })
+      .catch(function () { document.getElementById('err').textContent = 'That password did not open the list. Check it and try again.'; btn.disabled = false; btn.textContent = 'Open the list'; });
+  });
+})();
+</script>
+</body>
+</html>

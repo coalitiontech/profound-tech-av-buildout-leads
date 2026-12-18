@@ -1,0 +1,292 @@
+[
+  {
+    "id": "profound-commercial-av",
+    "brand": "profound",
+    "title": "Commercial AV Solutions",
+    "url": "https://profound-tech.com/services-hub/commercial-av-solution",
+    "type": "vertical",
+    "tags": [
+      "commercial",
+      "office",
+      "conference-room",
+      "boardroom",
+      "training-room",
+      "huddle-room",
+      "auditorium"
+    ],
+    "summary": "Installs and supports AV for offices: presentation rooms, huddle rooms, auditoriums, conference rooms, executive boardrooms, training rooms and multipurpose rooms. Custom or pre-engineered rooms, with ongoing support after install."
+  },
+  {
+    "id": "profound-government-av",
+    "brand": "profound",
+    "title": "Government AV Installation Services",
+    "url": "https://profound-tech.com/services-hub/government-av-solutions",
+    "type": "vertical",
+    "tags": [
+      "government",
+      "federal",
+      "state",
+      "local",
+      "secure-conferencing",
+      "network-operations-center"
+    ],
+    "summary": "AV for federal, state and local government, including video conferencing, network operations centers and rooms that move between secure and non-secure conferencing. Includes installation, training, maintenance and support."
+  },
+  {
+    "id": "profound-residential-av",
+    "brand": "profound",
+    "title": "Residential AV Installation Services",
+    "url": "https://profound-tech.com/services-hub/residential-av-solutions",
+    "type": "vertical",
+    "tags": [
+      "residential",
+      "home-theater",
+      "multi-room-audio",
+      "smart-home",
+      "lighting-control",
+      "estate",
+      "new-construction",
+      "retrofit"
+    ],
+    "summary": "Designs and installs home theaters, multi-room audio, smart home control and whole-home lighting and shade control, for homes and large estates. Works with construction and design teams. Custom or turnkey."
+  },
+  {
+    "id": "profound-zoom-rooms",
+    "brand": "profound",
+    "title": "Zoom Rooms Installers and Integration",
+    "url": "https://profound-tech.com/services-hub/zoom-conferencing-systems",
+    "type": "platform",
+    "tags": [
+      "zoom-rooms",
+      "conference-room",
+      "commercial"
+    ],
+    "summary": "Designs and installs Zoom Rooms for huddle rooms through boardrooms, with the room hardware included and little disruption to the working day."
+  },
+  {
+    "id": "profound-teams-rooms",
+    "brand": "profound",
+    "title": "Microsoft Teams Conference Room AV Installation",
+    "url": "https://profound-tech.com/services-hub/microsoft-teams-conferencing",
+    "type": "platform",
+    "tags": [
+      "microsoft-teams",
+      "teams-rooms",
+      "conference-room",
+      "commercial"
+    ],
+    "summary": "Designs and installs Microsoft Teams conference rooms, from equipment selection through ongoing maintenance and managed services."
+  },
+  {
+    "id": "profound-crestron",
+    "brand": "profound",
+    "title": "Crestron Installer for Commercial AV Systems",
+    "url": "https://profound-tech.com/services-hub/crestron-av-solutions",
+    "type": "platform",
+    "tags": [
+      "crestron",
+      "control-systems",
+      "command-center",
+      "commercial"
+    ],
+    "summary": "Crestron AV design, installation and managed support, from huddle rooms to command centers, planned and supported as one project."
+  },
+  {
+    "id": "profound-av-design",
+    "brand": "profound",
+    "title": "AV Design Services",
+    "url": "https://profound-tech.com/services-hub/av-design-services",
+    "type": "design",
+    "tags": [
+      "design",
+      "architects",
+      "interior-designers",
+      "schematics",
+      "design-build",
+      "new-construction"
+    ],
+    "summary": "AV design from concept to completion: schematics, single-line drawings and written technical narratives, coordinated with architects, designers and IT. Offers design-build or design-only retainers for bidding and early feasibility."
+  },
+  {
+    "id": "profound-design-consulting",
+    "brand": "profound",
+    "title": "Design and Consulting",
+    "url": "https://profound-tech.com/services#design-consulting",
+    "type": "design",
+    "tags": [
+      "design",
+      "consulting",
+      "pre-engineered",
+      "custom"
+    ],
+    "summary": "Pre-engineered or fully custom AV system planning by in-house engineers who review the space and requirements."
+  },
+  {
+    "id": "profound-installation",
+    "brand": "profound",
+    "title": "AV Installation and Integration",
+    "url": "https://profound-tech.com/services#installation",
+    "type": "installation",
+    "tags": [
+      "installation",
+      "integration",
+      "commercial",
+      "government",
+      "education"
+    ],
+    "summary": "AV installation and integration for businesses, governments, schools and more."
+  },
+  {
+    "id": "profound-managed-services",
+    "brand": "profound",
+    "title": "AV Managed Services and Support",
+    "url": "https://profound-tech.com/services-hub/av-managed-services-support",
+    "type": "managed-services",
+    "tags": [
+      "managed-services",
+      "support",
+      "help-desk",
+      "remote-monitoring",
+      "maintenance"
+    ],
+    "summary": "Ongoing support contracts: help desk by phone or email, ticketing, remote monitoring, preventative maintenance visits, emergency onsite support and system documentation."
+  },
+  {
+    "id": "profound-experience-center",
+    "brand": "profound",
+    "title": "Profound Experience Center",
+    "url": "https://profound-tech.com/xpc",
+    "type": "demo",
+    "tags": [
+      "demo",
+      "experience-center",
+      "zoom-rooms",
+      "teams-rooms"
+    ],
+    "summary": "Live or remote demos of conference room packages from Logitech, Yealink, Poly and Neat at the Chester Springs, PA and Santa Fe Springs, CA offices."
+  },
+  {
+    "id": "profound-equipment-guide",
+    "brand": "profound",
+    "title": "Conference Room Equipment and Pricing Guide",
+    "url": "https://profound-tech.com/products",
+    "type": "equipment",
+    "tags": [
+      "conferencing-bars",
+      "conference-displays",
+      "video-walls",
+      "microphones",
+      "displays"
+    ],
+    "summary": "Product pages for conferencing bars, conference displays, video walls, microphones and displays. Equipment links go to Chester Springs AV."
+  },
+  {
+    "id": "chester-room-solutions",
+    "brand": "chestersprings",
+    "title": "Video Conference Rooms",
+    "url": "https://chesterspringsav.com/video-conference-rooms/",
+    "type": "store-category",
+    "tags": [
+      "rooms",
+      "zoom-rooms",
+      "teams-rooms",
+      "google-meet",
+      "byod",
+      "small-room",
+      "medium-room",
+      "large-room"
+    ],
+    "summary": "Room kits sold online, sorted by room size (small, medium, large, ad hoc) and by platform (Zoom Rooms, Microsoft Teams Rooms, Google Meet, bring your own device)."
+  },
+  {
+    "id": "chester-conference-equipment",
+    "brand": "chestersprings",
+    "title": "Conference Equipment",
+    "url": "https://chesterspringsav.com/video-conferencing",
+    "type": "store-category",
+    "tags": [
+      "equipment",
+      "video-bars",
+      "conference-hubs",
+      "microphones",
+      "accessories"
+    ],
+    "summary": "Conferencing hardware sold online: all-in-one video bars, hubs, microphones, cables and connectors, mounts and storage."
+  },
+  {
+    "id": "chester-cameras",
+    "brand": "chestersprings",
+    "title": "Conferencing Cameras",
+    "url": "https://chesterspringsav.com/conference-equipment/cameras/",
+    "type": "store-category",
+    "tags": [
+      "cameras",
+      "video-bars",
+      "ptz",
+      "ai-framing"
+    ],
+    "summary": "Cameras for small, medium and large rooms, including all-in-one video bars, PTZ, ceiling and wall mount and AI auto-framing models."
+  },
+  {
+    "id": "chester-microphones",
+    "brand": "chestersprings",
+    "title": "Conference Microphones",
+    "url": "https://chesterspringsav.com/video-conferencing/microphones",
+    "type": "store-category",
+    "tags": [
+      "microphones",
+      "ceiling-microphones",
+      "speakerphones"
+    ],
+    "summary": "Tabletop, ceiling, wireless microphones and speakerphones for meeting rooms."
+  },
+  {
+    "id": "chester-conference-hubs",
+    "brand": "chestersprings",
+    "title": "Conference Hubs",
+    "url": "https://chesterspringsav.com/video-conferencing/conference-hubs",
+    "type": "store-category",
+    "tags": [
+      "hubs",
+      "compute",
+      "touch-controllers",
+      "wireless-presentation"
+    ],
+    "summary": "Collaboration hubs, compute appliances, wireless presentation hubs and touch controllers."
+  },
+  {
+    "id": "chester-personal-workspace",
+    "brand": "chestersprings",
+    "title": "Personal Workspace",
+    "url": "https://chesterspringsav.com/personal-workspace/",
+    "type": "store-category",
+    "tags": [
+      "webcams",
+      "headsets",
+      "docking-stations",
+      "keyboards-mice",
+      "bundles"
+    ],
+    "summary": "Desk gear for hybrid work: web cameras, headsets, docking stations, keyboards and mice and bundles."
+  },
+  {
+    "id": "chester-brands",
+    "brand": "chestersprings",
+    "title": "Shop by Brand",
+    "url": "https://chesterspringsav.com/brand/",
+    "type": "store-category",
+    "tags": [
+      "brands",
+      "logitech",
+      "yealink",
+      "poly",
+      "neat",
+      "crestron",
+      "jabra",
+      "lenovo",
+      "barco",
+      "optoma"
+    ],
+    "summary": "Brand pages for Barco, Crestron, Jabra, Lenovo, Logitech, Neat, Poly, Yealink, Optoma and others."
+  }
+]

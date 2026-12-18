@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AV project leads</title>
+<link rel="icon" href="logo-profound-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<!-- Layout: topbar-split. Header, one filter bar, then the list beside the open record. -->
+<header class="top">
+  <img src="logo-profound-color.svg" alt="Profound Technologies" class="logo" width="174" height="49">
+  <div class="title">
+    <h1 id="h1">AV project leads</h1>
+    <p class="figs" id="figs"></p>
+  </div>
+  <div class="right">
+    <nav class="tabs" id="tabs" aria-label="Sections">
+      <a href="#leads" data-tab="leads">Leads</a>
+      <a href="#companies" data-tab="companies">Companies</a>
+      <a href="#sources" data-tab="sources">Sources</a>
+      <a href="#scoring" data-tab="scoring">Scoring</a>
+      <a href="#services" data-tab="services">Services</a>
+    </nav>
+    <p class="asof" id="asof"></p>
+  </div>
+  <div class="second"><span>Also for</span><span class="plate"><img src="logo-chestersprings.png" alt="Chester Springs AV" width="500" height="85"></span></div>
+</header>
+<p class="sample" id="sample" hidden role="note"></p>
+
+<main id="view-leads" class="desk">
+  <div class="filters" id="filters" role="group" aria-label="Filters">
+    <input type="search" id="q" placeholder="Address, company, permit" aria-label="Search leads">
+    <div class="grades" id="grades" role="group" aria-label="Grade"></div>
+    <button type="button" class="openfilters" id="openfilters" aria-expanded="false" aria-controls="menus">Filters</button>
+    <div class="menus" id="menus"></div>
+  </div>
+  <div class="panes">
+    <section class="list" aria-label="Lead list">
+      <div class="listbar">
+        <p id="count" role="status"></p>
+        <div class="exports">
+          <button class="btn line" type="button" id="mail">Mailing list (CSV)</button>
+          <button class="btn line" type="button" id="csv">Export leads (CSV)</button>
+        </div>
+        <p class="active" id="active" hidden></p>
+      </div>
+      <div class="scroll" id="scroll">
+        <table>
+          <caption class="sr">Leads. Use J and K, or the arrow keys, to move through the list.</caption>
+          <thead><tr id="head"></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <div class="listmore" id="listmore"></div>
+        <p class="listnote" id="notes"></p>
+      </div>
+    </section>
+    <article class="record" id="record" aria-label="Lead record"></article>
+  </div>
+</main>
+
+<main class="doc" id="view-companies" hidden></main>
+<main class="doc" id="view-sources" hidden></main>
+<main class="doc" id="view-scoring" hidden></main>
+<main class="doc" id="view-services" hidden></main>
+<div class="tip" id="tip" hidden></div>
+<div id="printlabel" aria-hidden="true"></div>
+
+<script>window.__DATA__ = /*__DATA__*/null;</script>
+<script>/*__APP__*/</script>
+</body>
+</html>
