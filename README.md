@@ -6,7 +6,7 @@ AV has to be drawn into the plans before the ceilings close and the cabling goes
 
 **Live site:** https://hamzaaslamcoalition.github.io/profound-tech-av-buildout-leads/ (password required)
 
-**Refreshed twice a day.** A scheduled GitHub Actions job reads every source at 6:17 am and 6:17 pm Eastern in winter (7:17 in summer, since the schedule runs on UTC) and republishes the page. The scan of Dec 17, 2026 found 647 leads from 10 public sources: 49 grade A, 191 grade B, 316 grade C and 91 grade D. 425 of them name a company to write to, and 218 carry a published phone number. 3,103 records were read and left out, each counted under its reason on the Sources tab; 118 of those were further records of a job already listed.
+**Refreshed twice a day.** A scheduled GitHub Actions job reads every source at 6:17 am and 6:17 pm Eastern in winter (7:17 in summer, since the schedule runs on UTC) and republishes the page. The first scheduled scan, on the evening of Dec 17, 2026, found 671 leads from 11 public sources: 51 grade A, 197 grade B, 332 grade C and 91 grade D. 499 of them name a company to write to, and 219 carry a published phone number. 3,182 records were read and left out, each counted under its reason on the Sources tab; 120 of those were further records of a job already listed. The Sources tab always shows the latest scan's numbers.
 
 ## What a lead is
 
@@ -55,22 +55,23 @@ Between scans the collector keeps its history (cached lookups, each source's las
 
 | Source | Publisher | Reads back | Leads, Dec 17 scan | Contact fields |
 |---|---|---|---|---|
-| New York City plan filings | NYC Department of Buildings | 30 days | 141 | Owner company and the architecture or engineering firm |
+| New York City plan filings | NYC Department of Buildings | 30 days | 165 | Owner company and the architecture or engineering firm |
 | New York City building permits | NYC Department of Buildings | 30 days | 217 | General contractor with license, and the owner company. Address, phone and email from the City's license file when the names agree |
 | Washington, DC building permits | DC Department of Buildings | 30 days | 50 | Owner company |
 | Washington, DC certificates of occupancy | DC Department of Buildings | 30 days | 47 | The business moving in, and the owner with its address |
 | New Jersey construction permits | NJ Department of Community Affairs | 60 days | 126 | None on the permit. The street address and any named school or facility come from the state parcel file |
 | Maryland statewide building permits | State of Maryland | 120 days | 45 | None, unless the description names the tenant |
 | Pittsburgh permits | City of Pittsburgh, through WPRDC | 30 days | 9 | The contractor, on the few permits that name one |
-| Norfolk, VA permits | City of Norfolk | 30 days | 8 | None |
+| Norfolk, VA permits | City of Norfolk | 30 days | 7 | None |
 | City Record Online solicitations | NYC Department of Citywide Administrative Services | While open | 2 | The contracting contact the notice publishes |
 | Delaware open bids | State of Delaware | While open | 2 | Agency code and the bid link |
+| SAM.gov contract opportunities | US General Services Administration | 30 days, while open | 1 | The contracting contact the notice publishes |
 
 Lookups: the New York City tax lot file (building class), the New Jersey parcels file (street address) and the New York City license file (contractor address and phone). A lead built from several records is counted once, under its main source.
 
 New Jersey and Maryland publish late. New Jersey towns report once a month, and Maryland's counties report weeks after a permit is issued, so those sources read further back and their leads are older.
 
-**SAM.gov**, for federal bids, is built and switches on when a free SAM.gov API key is added as `SAM_API_KEY`. Until then it is listed as checked and not used.
+**SAM.gov** reads federal notices whose titles name audio, video or conference rooms, and keeps those in the seven states. It needs a free SAM.gov API key, stored as the `SAM_API_KEY` repository secret. SAM.gov keys expire after 90 days: when the key lapses, the source shows as refusing the key on the Sources tab, the run is marked for attention, and the other sources carry on. Renew the key on SAM.gov and set the secret again.
 
 **Checked and not used:**
 
@@ -111,7 +112,7 @@ Points in five groups. Timing: how recent the event is against how long a job of
 
 ## Rebuild locally
 
-The scheduled job does all of this on its own. To run it by hand: Node 20.12 or later (22 is what the job uses), no packages. The sources need no key; add `SAM_API_KEY=...` to `.env` to turn on SAM.gov.
+The scheduled job does all of this on its own. To run it by hand: Node 20.12 or later (22 is what the job uses), no packages. Every source but SAM.gov needs no key; put `SAM_API_KEY=...` in `.env` to include it in a run by hand.
 
 ```bash
 node scripts/collect.mjs                             # read every source and score -> data/leads.json
