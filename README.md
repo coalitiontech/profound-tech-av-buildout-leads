@@ -4,7 +4,7 @@ A password-protected list of offices, schools, public buildings, apartment build
 
 AV has to be drawn into the plans before the ceilings close and the cabling goes in. Building departments publish plan filings, permits and occupancy certificates, and public bodies publish their bids. Each record becomes a lead with a date, an address, the size of the job, the companies named on it, a grade, the matching services and a drafted letter.
 
-**Live site:** https://hamzaaslamcoalition.github.io/profound-tech-av-buildout-leads/ (password required)
+**Live site:** https://coalitiontech.github.io/profound-tech-av-buildout-leads/ (password required)
 
 **Refreshed twice a day.** A scheduled GitHub Actions job reads every source at 6:17 am and 6:17 pm Eastern in winter (7:17 in summer, since the schedule runs on UTC) and republishes the page. The first scheduled scan, on the evening of Dec 17, 2026, found 671 leads from 11 public sources: 51 grade A, 197 grade B, 332 grade C and 91 grade D. 499 of them name a company to write to, and 219 carry a published phone number. 3,182 records were read and left out, each counted under its reason on the Sources tab; 120 of those were further records of a job already listed. The Sources tab always shows the latest scan's numbers.
 
